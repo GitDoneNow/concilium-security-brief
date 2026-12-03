@@ -1,0 +1,30 @@
+Security Risk Brief: Thursday, December 3, 2026
+Concilium Security Risk Brief
+
+Welcome to the Concilium Security Risk Brief for Thursday, December third. Five minutes of security coverage from the last twenty four hours, to increase your situational awareness without decreasing your productivity. Here's what matters today.
+
+Today: another wave of Russian strikes across Ukraine, deadly unrest in Indonesia's Papua region, a roadside bomb that killed Kenyan soldiers near the Somali border, missile debris injuring four in Riyadh, and new U.S. sanctions action on a Pakistani bank's U.A.E. branches.
+
+We start in Ukraine. Reuters reports a wave of Russian attacks across Ukraine yesterday killed at least twenty one people. In Kyiv, the German embassy and the historic national opera house were damaged, and Reuters reports a drone attack killed a member of the opera's orchestra and the opera has suspended activity. In Kharkiv, the mayor said an attack on a bus station killed six people and wounded at least twelve, according to Reuters. The Institute for the Study of War assesses the Kremlin has signaled indifference to its strikes damaging foreign diplomatic missions.
+
+Next, Indonesia. The Jakarta Post reports at least ten people have been killed as unrest sweeps the Papua region, after six people, including a police officer, were killed in Jayapura yesterday around the anniversary of Papua's independence declaration. Australia's Smartraveller updated its Indonesia advice today, saying large demonstrations are occurring across cities in the Papua provinces, with reports of violence and property damage. It says airports, ports and roads may be affected, and advises limiting overland travel in affected areas during unrest. Australia's overall level for Indonesia is unchanged. Britain's Foreign Office also reports protests and travel disruption in the Papua region since December first.
+
+Turning to Kenya. Capital FM reports, citing a police incident report, that three Kenya Defence Forces soldiers were killed and several others injured when an explosion destroyed their vehicle in Mandera County. The troops had deployed after suspected militia members destroyed a Safaricom communication mast. Separately, Nairobi News reports a police officer from the elite Special Operations Group was shot dead near a police station in Garissa County, in what it describes as a suspected al-Shabaab attack.
+
+In Saudi Arabia, Reuters reports four people were injured yesterday when shrapnel from an intercepted Houthi missile fell on an office tower in Riyadh, citing Saudi Civil Defense. The U.S. State Department reissued alerts for Saudi Arabia, Kuwait and Bahrain urging Americans in the Middle East to exercise heightened vigilance. The alerts say Iran has launched attacks targeting U.S. assets in Bahrain and Kuwait.
+
+And on sanctions, the U.S. Treasury said yesterday that FinCEN took steps to cut the U.A.E. branches of Pakistan's United Bank Limited off from U.S. correspondent banking. Treasury's Office of Foreign Assets Control also sanctioned Omer Farooq Butt, a U.A.E.-based Pakistani national it says used his position at the bank to help Iran evade sanctions.
+
+Now a few quick notes by region.
+
+In Africa, an update from eastern Congo: the outlet Media Congo reports new clashes yesterday between the Congolese army, backed by allied militias, and the rebel F.R.N., also known as M23, between Nyakabere and Sange in Uvira territory, with fighting also reported toward Lemera.
+
+In Europe, the State Department says a nationwide rail strike in Italy is planned to start this evening, followed by a nationwide general strike tomorrow, Friday. It says to expect disruptions to rail and air travel, taxis, highways and public transport, with demonstrations planned in cities including Milan, Rome and Naples.
+
+In the Middle East, Reuters reports Israel's military said it demolished six Jewish settler outposts in the West Bank from which violence had been carried out against Palestinians.
+
+In South Asia, Reuters reports Nepal has declared dead thousands of people missing since the August floods, the head of the country's disaster authority said.
+
+And in cyber news, Microsoft Threat Intelligence reports tampered installers for two Windows utilities, Q-Dir and DesktopOK, delivered a remote access trojan alongside the expected software, and that removing the utilities did not remove a separate backdoor on some devices.
+
+That's today's brief. These security developments come from government travel advisories and trusted analysts, curated by the Concilium Security Risk Management Team. The brief summarizes public reporting and isn't a substitute for your own risk assessment, so check the original source before making travel decisions. This brief is digitally narrated. Questions? Reach Concilium at info at concilium dot U.S. Thanks for listening, and stay safe.
