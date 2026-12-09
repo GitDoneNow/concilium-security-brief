@@ -1,0 +1,34 @@
+Security Risk Brief: Wednesday, December 9, 2026
+Concilium Security Risk Brief
+
+Welcome to the Concilium Security Risk Brief for Wednesday, December ninth. Five minutes of security coverage from the last twenty four hours, to increase your situational awareness without decreasing your productivity. Here's what matters today.
+
+Saudi Arabia first. Reuters reports Riyadh's Kingdom Tower was damaged in a Houthi missile attack early this morning, injuring thirteen people. Al Jazeera reports Saudi Arabia said its air defenses intercepted two ballistic missiles launched toward the capital. Australia's Smartraveller updated its advice today. Saudi Arabia stays at Do Not Travel, Australians should avoid all travel to the King Abdullah Financial District, Kingdom Tower and Al Faisaliah Tower, and those who choose to leave should consider car, train or bus routes, including to aviation hubs in the UAE and Qatar.
+
+Afghanistan and Pakistan. Reuters reports Afghanistan says its retaliatory strikes on a Pakistani intelligence site killed or wounded twenty four people. In Nushki, Balochistan, the deputy commissioner said a drone was brought down overnight with electronic countermeasures and caused no deaths or injuries, according to local outlets.
+
+Also in Pakistan, The News Tribe reports the Kohat regional police officer said more than thirty militants attacked a police checkpost in Orakzai district overnight, took control of it and abducted ten police personnel. The Pakistani Taliban claimed the attack and said it captured nine police and a peace committee member.
+
+Lebanon. The UK Foreign Office updated its advice with new information on demonstrations affecting access to Beirut's Rafic Hariri International Airport. It says Hezbollah supporters have demonstrated since December first, with temporary road closures, including routes to and from the airport, and reported clashes with security forces.
+
+Albania. The US State Department says demonstrations continue in central Tirana and around government buildings, and some have turned into violent riots with incendiary devices and thrown rocks. The US Embassy has advised its personnel to avoid all demonstration areas. Reuters reports students are calling for more protests.
+
+Now a few quick notes by region.
+
+In India, Reuters reports authorities have quarantined more than three hundred people after a Nipah virus outbreak in one district caused at least two deaths. The New Indian Express reports a district bulletin in Jagtial, Telangana, now puts the toll at five, including a suspected case.
+
+In Colombia, on Sunday, December sixth, an explosive device went off in San José del Guaviare, and the governor's office is offering a reward, La Silla Vacía reports. Local outlets say it detonated near the offices of the International Committee of the Red Cross, causing damage but no injuries.
+
+In Northern Ireland, police say a security alert in Portadown has ended. Belfast Live reports a viable device delivered to an Army Reserve Centre was made safe, with a second operation in Newry.
+
+In Azerbaijan, Radio Free Europe reports a court in Baku sentenced opposition leader Ali Karimli to seventeen years in prison on charges of plotting to overthrow the president.
+
+In Africa, the Red Cross says renewed fighting in the Democratic Republic of the Congo has forced more than one thousand people to flee to Burundi. Reuters reports exclusively that the US has halted contributions to Ebola hazard bonuses and is calling on Congo to do more. In Ethiopia, ACLED reports fighting between federal forces and Tigrayan forces continued on Monday, December seventh, with clashes in Irob. And The Record reports South Africa's state port operator declared force majeure following a cyberattack.
+
+In Asia, Reuters reports exclusively that China put an American seismologist on trial despite US requests for his release, according to two US officials and his wife. Smartraveller says Cyclone Kaani is expected to affect the Maldives from today, and the UK Foreign Office says Maldivian authorities warn of heavy rain, strong winds and rough seas through Saturday.
+
+On cyber, Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users, which uses a fake CAPTCHA to trick targets into pasting a PowerShell command.
+
+And on sanctions, the US Treasury sanctioned a global network of illicit shipping facilitators tied to Iranian petroleum trade, and the State Department sanctioned an Iranian oil network and Iran's Lakan Prison.
+
+That's today's brief. These security developments come from government travel advisories and trusted analysts, curated by the Concilium Security Risk Management Team. The brief summarizes public reporting and isn't a substitute for your own risk assessment, so check the original source before making travel decisions. This brief is digitally narrated. Questions? Reach Concilium at info at concilium dot U.S. Thanks for listening, and stay safe.
